@@ -15,7 +15,7 @@ A lightweight Linux desktop application (Qt6 / PySide6) for managing local AI se
 Clone the repository and run the universal installer:
 
 ```bash
-git clone https://github.com/<your-username>/local-ai-control.git
+git clone https://github.com/AboutPNG/local-ai-control.git
 cd local-ai-control
 ./install.sh
 ```

@@ -474,6 +474,7 @@ EOF
         printf '\n'
         warn "${BIN_DIR} is not currently in your PATH."
         warn "Add this line to ~/.bashrc or ~/.zshrc so you can run '${APP_ID}' directly:"
+        # shellcheck disable=SC2016
         printf '  export PATH="%s:$PATH"\n' "$BIN_DIR"
     fi
 }
