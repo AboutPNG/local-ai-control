@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Local AI Control
+GenericName=AI service manager
+Comment=Start and stop local AI services (llama.cpp, OpenClaw, Ollama) and clean up leftover GPU/RAM use
+Exec=@EXEC@
+Icon=preferences-system-performance
+Terminal=false
+Categories=System;Monitor;
+Keywords=llama;ollama;openclaw;gpu;vram;ai;llm;
+StartupNotify=true
+StartupWMClass=local-ai-control
